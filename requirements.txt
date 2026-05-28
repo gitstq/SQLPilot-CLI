@@ -1,0 +1,11 @@
+# SQLPilot-CLI
+# 轻量级终端SQL智能查询与分析引擎
+# 注意: 本项目为零依赖设计，此文件仅用于可选的扩展功能
+
+# 可选依赖 - 用于MySQL/PostgreSQL支持
+# pymysql>=1.0.0
+# psycopg2-binary>=2.9.0
+
+# 可选依赖 - 用于增强的终端界面
+# rich>=13.0.0
+# prompt-toolkit>=3.0.0
